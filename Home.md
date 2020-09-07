@@ -1,5 +1,4 @@
-Welcome to the arkid wiki!
 
+# ArkID V2 Design Docs
 
-ArkID V2 Design Docs
-
+1. [API](https://github.com/longguikeji/arkid/wiki/ArkID-V2-API) 
