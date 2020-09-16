@@ -39,7 +39,7 @@ _请求头token支持自定义？_
 
 包括手机号、邮箱
 
-## 账号权限 [/ucenter/perm/]
+## 账号权限 [/ucenter/permission/]
 
 ### 查询个人权限 [GET]
 
@@ -117,39 +117,55 @@ _请求头token支持自定义？_
 
 ### 更新成员 [PATCH]
 
-# Group Perm
+# Group permission
 
 权限管理模块
 
-## 所有权限 [/perm/]
+## 所有权限 [/permission/]
 
 ### 查询所有权限 [GET]
 
 ### 创建新权限 [POST]
 
-## 指定权限 [/perm/{uuid}/]
+## 指定权限 [/permission/{uuid}/]
 
 ### 查询指定权限 [GET]
 
 ### 更新指定权限 [PATCH]
 
-## 指定用户 [/perm/user/{username}/]
+## 指定用户 [/permission/user/{username}/]
 
 ### 查询指定用户的所有权限 [GET]
 
 ### 更新指定用户的权限 [PATCH]
 
-## 指定用户组 [/perm/group/{uuid}/]
+## 指定用户组 [/permission/group/{uuid}/]
 
 ### 查询用户组所有权限 [GET]
 
 ### 更新用户组权限 [PATCH]
 
-## 指定角色 [/perm/role/{uuid}/]
+## 指定角色 [/permission/role/{uuid}/]
 
 ### 查询指定角色的所有权限 [GET]
 
 ### 更新指定角色的权限 [PATCH]
+
+## 权限+子孙 [/permission/{uuid}/list/]
+
+### 查询权限+子孙 [GET]
+
+## 权限+子孙的树结构 [/permission/{uuid}/tree/]
+
+### 查询权限+子孙 [GET]
+
+## 子权限 [/permission/{uuid}/permission/]
+
+### 查询子权限 [GET]
+
+### 创建子权限 [POST]
+
+### 更新子权限 [PATCH]
 
 # Group Role
 
@@ -169,7 +185,7 @@ _请求头token支持自定义？_
 
 ### 删除角色信息 [DELETE]
 
-## 角色权限集合 [/role/{uuid}/perm/]
+## 角色权限集合 [/role/{uuid}/permission/]
 
 ### 查询权限集合 [GET]
 
