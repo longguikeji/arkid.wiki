@@ -218,3 +218,19 @@ _请求头token支持自定义？_
 ### 创建子角色 [POST]
 
 ### 更新子角色 [PATCH]
+
+# Group Config
+
+## 新建、查询实体字段 [/config/entity_field/]
+
+### 创建新实体字段 [POST]
+
+### 查询所有实体字段 [GET]
+
+## 指定实体字段 [/config/entity_field/{uuid}/]
+
+### 查询实体字段 [GET]
+
+### 更新实体字段 [PATCH]
+
+### 删除实体字段 [DELETE]
