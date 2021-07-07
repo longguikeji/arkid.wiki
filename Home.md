@@ -24,8 +24,28 @@ ArkID 的理念是 BYOIDaaS（Build Your Own IDaaS）from Day1，从第一天开
 
 ## 用户手册
 ### [功能导览](功能导览)
+### [插件](插件)
 
-## V2 Design Docs
+## 解决方案
+### [经典客户](经典客户)
+### [使用场景](使用场景)
+### [技术支持与培训](技术支持与培训)
 
-1. Overall Architecture 
-2. [API](https://github.com/longguikeji/arkid/wiki/ArkID-V2-API) 
+## API与SDK
+### [API文档](http://default.arkid.vtwo.longguikeji.com/api/schema/redoc/)
+### [SDK下载](SDK下载)
+
+## 二次开发指南
+### [开发规范](开发规范)
+### [开发环境](开发环境)
+### [代码测试](代码测试)
+### [架构设计](架构设计)
+
+## 生态系统
+### [团队介绍](团队介绍)
+### [加入社区](加入社区)
+### [论坛]()
+### [博客]()
+
+## 商业伙伴
+### [成为伙伴](成为伙伴)
