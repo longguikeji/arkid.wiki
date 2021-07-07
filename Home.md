@@ -14,6 +14,7 @@ ArkID 的理念是 BYOIDaaS（Build Your Own IDaaS）from Day1，从第一天开
 
 ## 快速开始
 [部署](部署)
+
 [接入第一个应用](接入第一个应用)
 
 ## 基本概念
