@@ -11,8 +11,6 @@ ArkID 的理念是 BYOIDaaS（Build Your Own IDaaS）from Day1，从第一天开
 ## DEMO
 [http://arkid.vtwo.longguikeji.com](http://arkid.vtwo.longguikeji.com)
 
-欢迎加入技术交流QQ群（167885406）
-
 ## 快速开始
 [部署](部署)
 
@@ -46,6 +44,7 @@ ArkID 的理念是 BYOIDaaS（Build Your Own IDaaS）from Day1，从第一天开
 ## 生态系统
 ### [团队介绍](团队介绍)
 ### [加入社区](加入社区)
+欢迎加入技术交流QQ群（167885406）
 ### [论坛]()
 ### [博客]()
 
