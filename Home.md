@@ -23,7 +23,7 @@ ArkID 的理念是 BYOIDaaS（Build Your Own IDaaS）from Day1，从第一天开
 [LDAP](LDAP) | [OAuth2](OAuth2) | [OIDC](OIDC) | [SAML2](SAML2)
 
 ## 用户手册
-### [功能导览](功能导览)
+### [功能介绍](用户手册/功能介绍)
 ### [默认插件](默认插件)
 
 ## 解决方案
