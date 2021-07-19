@@ -1,4 +1,3 @@
-## 简介
 ArkID，方舟一账通，是一个基于 Vue + Django 框架，插件化、多租户、前后端分离的开源IDaaS产品，采用了LGPL-3.0开源协议。
 
 ArkID 的理念是 BYOIDaaS（Build Your Own IDaaS）from Day1，从第一天开始构建自己专属的 IDaaS 身份中台，以应对组织在数字化过程中身份治理危机！ArkID 既可以作为企业终端客户统一管理 CIAM，也可作为企业内部雇员、外部伙伴统一身份管理平台BIAM。
