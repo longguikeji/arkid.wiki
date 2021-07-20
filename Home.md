@@ -17,7 +17,7 @@ ArkID 的理念是 BYOIDaaS（Build Your Own IDaaS）from Day1，从第一天开
 ### 认证与授权协议
 [LDAP](LDAP) | [OAuth2](OAuth2) | [OIDC](OIDC) | [SAML2](SAML2)
 ## 用户手册
-[功能介绍](用户手册.功能介绍) | [默认插件](默认插件)
+[功能介绍](用户手册) | [默认插件](默认插件)
 ## 解决方案
 [经典客户](经典客户) | [使用场景](使用场景) | [技术支持与培训](技术支持与培训)
 ## API与SDK
