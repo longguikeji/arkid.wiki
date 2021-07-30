@@ -15,7 +15,7 @@ ArkID 的理念是 BYOIDaaS（Build Your Own IDaaS）from Day1，从第一天开
 ## 基本概念
 [Provisioning](Provisioning) | [WebHook](WebHook)
 ### 认证与授权协议
-[LDAP](LDAP) | [OAuth2](OAuth2) | [OIDC](OIDC) | [SAML2](SAML2)
+[LDAP](https://github.com/longguikeji/arkid/wiki/LDAP) | [OAuth2](https://github.com/longguikeji/arkid/wiki/OAuth2) | [OIDC](https://github.com/longguikeji/arkid/wiki/OIDC) | [SAML2](https://github.com/longguikeji/arkid/wiki/SAML2)
 ## 功能介绍
 [用户手册](https://github.com/longguikeji/arkid/wiki/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C) | [默认插件](默认插件)
 ## 解决方案
