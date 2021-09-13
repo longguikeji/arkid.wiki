@@ -19,7 +19,7 @@ OAuth2协议主要有**四个主体：**
 1. 客户端使用令牌，向资源服务器申请获取资源。
 1. 资源服务器确认令牌无误，同意向客户端开放资源。
 
-### 接入文档(https://www.yuque.com/longguikeji/arkid2/gt5rdm)
+### [接入文档](https://www.yuque.com/longguikeji/arkid2/gt5rdm)
 
 
 更多OAuth2内容，可以参考[协议规范](https://tools.ietf.org/html/rfc6749)。
